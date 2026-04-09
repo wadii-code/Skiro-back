@@ -14,8 +14,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@prisma/adapter-pg": "^7.5.0",
-    "@prisma/client": "^5.22.0",
+    "@prisma/adapter-pg": "^5.20.0",
+    "@prisma/client": "^5.20.0",
     "@supabase/supabase-js": "^2.99.1",
     "bcryptjs": "^3.0.3",
     "cookie-parser": "^1.4.7",
@@ -29,6 +29,7 @@
     "multer": "^2.1.1",
     "nodemon": "^3.1.14",
     "pg": "^8.20.0",
+    "prisma": "^5.20.0",
     "slugify": "^1.6.8",
     "zod": "^4.3.6"
   },
@@ -43,7 +44,6 @@
     "@types/node": "^25.5.0",
     "@types/pg": "^8.18.0",
     "@vercel/node": "^4.0.0",
-    "prisma": "^6.19.3",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.9.3"
   }
